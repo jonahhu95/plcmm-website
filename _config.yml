@@ -1,0 +1,47 @@
+# Welcome to Jekyll!
+
+# Theme Settings
+remote_theme: "mmistakes/minimal-mistakes"
+minimal_mistakes_skin: "default"
+
+# Site Settings
+locale                   : "en-US"
+title                    : "Site Title"
+title_separator          : "-"
+subtitle                 : "Site Subtitle"
+name                     : "Your Name"
+description              : "An amazing website."
+url                      : "" 
+baseurl                  : "" 
+repository               : "" 
+
+# Author Settings
+author:
+  name             : "Your Name"
+  avatar           : 
+  bio              : "I am an amazing person."
+  location         : "Anywhere"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/"
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
