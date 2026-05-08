@@ -9,6 +9,7 @@ group :jekyll_plugins do
   gem "jekyll-paginate"
   gem "jekyll-gist"
   gem "jekyll-feed"
+  gem "jekyll-remote-theme"
 end
 
 gem "csv", "~> 3.3"
